@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2107828431048380922",
+    "created_at": "2026-10-07T14:12:11.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T15:12:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107836389152981318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2044813899816402944",
+          "start": 0,
+          "username": "gzgzgzgzds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107836389152981318",
+    "in_reply_to_user_id": "2044813899816402944",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107828431048380922",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gzgzgzgzds 好想看。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 39878,
+        "height": 720,
+        "media_key": "13_2107828244716376064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107828244716376064/img/VLH0UonNnfEd1_ve.jpg",
+        "public_metrics": {
+          "view_count": 14
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107828244716376064/vid/avc1/480x270/AJ6Sm88gjRL7jBCF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107828244716376064/vid/avc1/640x360/eTDQqI7ngkLC0FX9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107828244716376064/vid/avc1/1280x720/1KLy74lBu-f4jdUj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107828244716376064/pl/jRPWmj2ZiEst1lSS.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2107828431048380922",
+        "created_at": "2026-10-07T14:12:11.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T15:12:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107836389152981318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2044813899816402944",
+              "start": 0,
+              "username": "gzgzgzgzds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107836389152981318",
+        "in_reply_to_user_id": "2044813899816402944",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107828431048380922",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gzgzgzgzds 好想看。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107828244716376064"
+          ]
+        },
+        "author_id": "2044813899816402944",
+        "conversation_id": "2107828431048380922",
+        "created_at": "2026-10-07T13:40:34.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T14:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107828431048380922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H75HHQnV5K",
+              "end": 51,
+              "expanded_url": "https://x.com/gzgzgzgzds/status/2107828431048380922/video/1",
+              "media_key": "13_2107828244716376064",
+              "start": 28,
+              "url": "https://t.co/H75HHQnV5K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107828431048380922",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107828244716376064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Skipskipbenben\n林以乐的声音真的太特别了 https://t.co/H75HHQnV5K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2107836389152981318",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "1918010753875120447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103861953957675008/tKi1GYTG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17276,
+          "following_count": 152,
+          "like_count": 5977,
+          "listed_count": 31,
+          "media_count": 935,
+          "tweet_count": 7305
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T16:23:25.000Z",
+        "description": "世界上的音乐是听不完的\n\nhttps://t.co/edXlGiJ0Ke",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gzgzgzgzds",
+                "end": 36,
+                "expanded_url": "https://ngl.link/gzgzgzgzds",
+                "start": 13,
+                "url": "https://t.co/edXlGiJ0Ke"
+              }
+            ]
+          }
+        },
+        "id": "2044813899816402944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107835148733649195",
+        "name": "p2p",
+        "pinned_tweet_id": "2082504334823305655",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044813899816402944/1791042587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106410957799145472/1ksyJ1wa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 407,
+          "like_count": 3830,
+          "listed_count": 3,
+          "media_count": 189,
+          "tweet_count": 1237
+        },
+        "url": "",
+        "username": "gzgzgzgzds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

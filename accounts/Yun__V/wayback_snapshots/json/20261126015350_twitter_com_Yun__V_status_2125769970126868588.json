@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2125653161721692346",
+    "created_at": "2026-11-26T01:53:50.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T02:53:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125769970126868588"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2008219501989617664",
+          "start": 0,
+          "username": "Trister0117"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125769970126868588",
+    "in_reply_to_user_id": "2008219501989617664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125704759319699502",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Trister0117 穷逼 20块钱点个外卖都点不了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2125653161721692346",
+        "created_at": "2026-11-26T01:53:50.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:53:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125769970126868588"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2008219501989617664",
+              "start": 0,
+              "username": "Trister0117"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125769970126868588",
+        "in_reply_to_user_id": "2008219501989617664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125704759319699502",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Trister0117 穷逼 20块钱点个外卖都点不了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2008219501989617664",
+        "conversation_id": "2125653161721692346",
+        "created_at": "2026-11-25T21:34:42.000Z",
+        "display_text_range": [
+          8,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T22:34:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125704759319699502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1650126478213001216",
+              "start": 0,
+              "username": "Yun__V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125704759319699502",
+        "in_reply_to_user_id": "1650126478213001216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125653161721692346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yun__V 穷逼 20块钱点个外卖都点不了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2125769970126868588",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17700,
+          "following_count": 153,
+          "like_count": 6082,
+          "listed_count": 31,
+          "media_count": 975,
+          "tweet_count": 7514
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-05T16:50:24.000Z",
+        "description": "晚安，Zoë，舍不得你孤单——",
+        "id": "2008219501989617664",
+        "is_identity_verified": false,
+        "location": "幼稚园",
+        "most_recent_tweet_id": "2125704759319699502",
+        "name": "子夜",
+        "pinned_tweet_id": "2022980903577006169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008219501989617664/1789230147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098809429089271808/Yw4a3YHo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 59,
+          "like_count": 316,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1329
+        },
+        "url": "",
+        "username": "Trister0117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

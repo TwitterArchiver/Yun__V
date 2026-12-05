@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119045776328536064"
+      ],
+      "media_source_tweet_id": [
+        "2119045891386662940"
+      ]
+    },
+    "author_id": "1650126478213001216",
+    "conversation_id": "2119379666494734650",
+    "created_at": "2026-11-08T10:41:03.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T11:41:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119379666494734650"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "833920951481880577",
+          "start": 3,
+          "username": "radicaivy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UiQjncdY0d",
+          "end": 58,
+          "expanded_url": "https://x.com/radicaivy/status/2119045891386662940/video/1",
+          "media_key": "13_2119045776328536064",
+          "start": 35,
+          "url": "https://t.co/UiQjncdY0d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119379666494734650",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2119045776328536064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 109
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119045891386662940",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @radicaivy: 絶縁 / Trooper Salute https://t.co/UiQjncdY0d"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 179133,
+        "height": 684,
+        "media_key": "13_2119045776328536064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119045776328536064/img/hqBPSeUNnEYj_cqL.jpg",
+        "public_metrics": {
+          "view_count": 11197
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045776328536064/vid/avc1/360x270/aNyyW24Rrc-GeREd.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045776328536064/vid/avc1/480x360/7oX56Oxd61UxFrmQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045776328536064/vid/avc1/912x684/sq9Ve9ytBs8eYDaI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119045776328536064/pl/Jxu-DmTcDQ1MG5tr.m3u8?v=cfc"
+          }
+        ],
+        "width": 912
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119045776328536064"
+          ],
+          "media_source_tweet_id": [
+            "2119045891386662940"
+          ]
+        },
+        "author_id": "1650126478213001216",
+        "conversation_id": "2119379666494734650",
+        "created_at": "2026-11-08T10:41:03.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:41:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119379666494734650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "833920951481880577",
+              "start": 3,
+              "username": "radicaivy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UiQjncdY0d",
+              "end": 58,
+              "expanded_url": "https://x.com/radicaivy/status/2119045891386662940/video/1",
+              "media_key": "13_2119045776328536064",
+              "start": 35,
+              "url": "https://t.co/UiQjncdY0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119379666494734650",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2119045776328536064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 109
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119045891386662940",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @radicaivy: 絶縁 / Trooper Salute https://t.co/UiQjncdY0d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119045776328536064"
+          ]
+        },
+        "author_id": "833920951481880577",
+        "conversation_id": "2119045891386662940",
+        "created_at": "2026-11-07T12:34:45.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:34:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119045891386662940"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UiQjncdY0d",
+              "end": 43,
+              "expanded_url": "https://x.com/radicaivy/status/2119045891386662940/video/1",
+              "media_key": "13_2119045776328536064",
+              "start": 20,
+              "url": "https://t.co/UiQjncdY0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119045891386662940",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2119045776328536064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 179,
+          "impression_count": 29934,
+          "like_count": 892,
+          "quote_count": 13,
+          "reply_count": 3,
+          "retweet_count": 109
+        },
+        "reply_settings": "everyone",
+        "text": "絶縁 / Trooper Salute https://t.co/UiQjncdY0d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2119379666494734650",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17594,
+          "following_count": 155,
+          "like_count": 6047,
+          "listed_count": 32,
+          "media_count": 959,
+          "tweet_count": 7415
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-21T06:07:03.000Z",
+        "description": "モモンガ推し\nドナ、ジェラ、オル君、スティッチ",
+        "id": "833920951481880577",
+        "is_identity_verified": false,
+        "location": "202号室",
+        "most_recent_tweet_id": "2119336866415878238",
+        "name": "☂️",
+        "pinned_tweet_id": "1436542602107441157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/833920951481880577/1663556611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077693321888284672/-cgUBl0t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1254,
+          "following_count": 1218,
+          "like_count": 55281,
+          "listed_count": 18,
+          "media_count": 1407,
+          "tweet_count": 6275
+        },
+        "url": "",
+        "username": "radicaivy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

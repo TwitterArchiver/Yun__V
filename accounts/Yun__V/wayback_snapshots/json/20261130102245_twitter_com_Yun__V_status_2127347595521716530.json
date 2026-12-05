@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2127296973409767844",
+    "created_at": "2026-11-30T10:22:45.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T11:22:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127347595521716530"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1843718242621370371",
+          "start": 0,
+          "username": "hiruhikaria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127347595521716530",
+    "in_reply_to_user_id": "1843718242621370371",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127328326461321559",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hiruhikaria 顺男抵制黄赌毒的时候把黄忘得一干二净😹😹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2127296973409767844",
+        "created_at": "2026-11-30T10:22:45.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:22:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127347595521716530"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1843718242621370371",
+              "start": 0,
+              "username": "hiruhikaria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127347595521716530",
+        "in_reply_to_user_id": "1843718242621370371",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127328326461321559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hiruhikaria 顺男抵制黄赌毒的时候把黄忘得一干二净😹😹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1843718242621370371",
+        "conversation_id": "2127296973409767844",
+        "created_at": "2026-11-30T09:06:11.000Z",
+        "display_text_range": [
+          8,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127328326461321559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1650126478213001216",
+              "start": 0,
+              "username": "Yun__V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127328326461321559",
+        "in_reply_to_user_id": "1650126478213001216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127296973409767844",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yun__V 顺男抵制黄赌毒的时候把黄忘得一干二净😹😹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2127347595521716530",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17730,
+          "following_count": 154,
+          "like_count": 6095,
+          "listed_count": 31,
+          "media_count": 977,
+          "tweet_count": 7537
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T18:21:07.000Z",
+        "description": "感谢您在茫茫人海中看见我(*´꒳`*)\n我是光，id叫ヒカリ、ア！（hikari，\n啊！）是想让人有一种惊叹的感觉ww\n我07/身心女/偶尔od/戒割快两年啦！\n我有对象呀カレシいますUwU\n谢谢你们的喜欢，我爱你们耶👾成分相同秒互fo（除非推特没给我提醒）\n中文🆗日本語下手🥲English very poor",
+        "id": "1843718242621370371",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127330196890304536",
+        "name": "HikariA",
+        "pinned_tweet_id": "2091474006528360668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843718242621370371/1795169733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123715330241675264/ZJGAjynf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 477,
+          "following_count": 179,
+          "like_count": 5602,
+          "listed_count": 4,
+          "media_count": 255,
+          "tweet_count": 1414
+        },
+        "url": "",
+        "username": "hiruhikaria",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2107985814248669504",
+    "created_at": "2026-10-08T08:04:48.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:04:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108106320704664048"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1942973643962634240",
+          "start": 0,
+          "username": "whywhymemee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108106320704664048",
+    "in_reply_to_user_id": "1942973643962634240",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107985814248669504",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whywhymemee 不准"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2107985814248669504",
+        "created_at": "2026-10-08T08:04:48.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:04:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108106320704664048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1942973643962634240",
+              "start": 0,
+              "username": "whywhymemee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108106320704664048",
+        "in_reply_to_user_id": "1942973643962634240",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107985814248669504",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whywhymemee 不准"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942973643962634240",
+        "conversation_id": "2107985814248669504",
+        "created_at": "2026-10-08T00:05:57.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T01:05:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107985814248669504"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107985814248669504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 168,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "要不我去死吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2108106320704664048",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "1918010753875120447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103861953957675008/tKi1GYTG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17308,
+          "following_count": 152,
+          "like_count": 5976,
+          "listed_count": 31,
+          "media_count": 935,
+          "tweet_count": 7308
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T15:46:39.000Z",
+        "description": "",
+        "id": "1942973643962634240",
+        "is_identity_verified": false,
+        "location": "家里",
+        "most_recent_tweet_id": "2107985814248669504",
+        "name": "（：sorryimbat",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942973643962634240/1790651257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075949529384509440/QDd0sZvT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 101,
+          "like_count": 3169,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 100
+        },
+        "url": "",
+        "username": "whywhymemee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

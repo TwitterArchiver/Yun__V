@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2124526084633108959",
+    "created_at": "2026-11-22T15:31:05.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:31:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124526084633108959"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/goodbyemisao/s…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/goodbyemisao/status/2123476276002300176",
+          "start": 3,
+          "url": "https://t.co/8Sj6QcamKM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124526084633108959",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123476276002300176",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好想 https://t.co/8Sj6QcamKM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2123476269660618752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqYXwAALRX8.jpg",
+        "width": 683
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2123476269576732672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqEXwAAyCY_.jpg",
+        "width": 683
+      },
+      {
+        "height": 959,
+        "media_key": "3_2123476269564076034",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqBWoAISfaG.jpg",
+        "width": 640
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123476269580881921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqFXEAE137v.jpg",
+        "width": 1356
+      },
+      {
+        "height": 900,
+        "media_key": "3_2123476269597704192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqJXwAAhMub.jpg",
+        "width": 600
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123476269559902208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgaaqAW8AA7nqz.jpg",
+        "width": 1357
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2124526084633108959",
+        "created_at": "2026-11-22T15:31:05.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:31:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124526084633108959"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/goodbyemisao/s…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/goodbyemisao/status/2123476276002300176",
+              "start": 3,
+              "url": "https://t.co/8Sj6QcamKM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124526084633108959",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123476276002300176",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想 https://t.co/8Sj6QcamKM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123476269660618752",
+            "3_2123476269576732672",
+            "3_2123476269564076034",
+            "3_2123476269580881921",
+            "3_2123476269597704192",
+            "3_2123476269559902208"
+          ]
+        },
+        "author_id": "1978908591835820032",
+        "conversation_id": "2123476276002300176",
+        "created_at": "2026-11-19T17:59:31.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:59:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123476276002300176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/1",
+              "media_key": "3_2123476269660618752",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            },
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/2",
+              "media_key": "3_2123476269576732672",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            },
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/3",
+              "media_key": "3_2123476269564076034",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            },
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/4",
+              "media_key": "3_2123476269580881921",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            },
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/5",
+              "media_key": "3_2123476269597704192",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            },
+            {
+              "display_url": "pic.x.com/KgMLnRA3b8",
+              "end": 70,
+              "expanded_url": "https://x.com/goodbyemisao/status/2123476276002300176/photo/6",
+              "media_key": "3_2123476269559902208",
+              "start": 47,
+              "url": "https://t.co/KgMLnRA3b8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123476276002300176",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123476269660618752"
+          },
+          {
+            "media_key": "3_2123476269576732672"
+          },
+          {
+            "media_key": "3_2123476269564076034"
+          },
+          {
+            "media_key": "3_2123476269580881921"
+          },
+          {
+            "media_key": "3_2123476269597704192"
+          },
+          {
+            "media_key": "3_2123476269559902208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 406,
+          "impression_count": 27267,
+          "like_count": 2612,
+          "quote_count": 11,
+          "reply_count": 0,
+          "retweet_count": 380
+        },
+        "reply_settings": "everyone",
+        "text": "Alice Auaa\nSpring/Summer 2014\n“Sleep in Water” https://t.co/KgMLnRA3b8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2124526084633108959",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17671,
+          "following_count": 153,
+          "like_count": 6070,
+          "listed_count": 30,
+          "media_count": 973,
+          "tweet_count": 7499
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-16T19:39:54.000Z",
+        "description": "18\nfashion lover",
+        "id": "1978908591835820032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124315868461228312",
+        "name": "Goodbye, Misao!",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978908591835820032/1795261517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124106828334104576/SBFk1mOl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 447,
+          "following_count": 23,
+          "like_count": 1843,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "goodbyemisao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

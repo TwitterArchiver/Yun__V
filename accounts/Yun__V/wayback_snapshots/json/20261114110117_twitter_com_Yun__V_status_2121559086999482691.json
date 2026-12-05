@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2121342167230861708",
+    "created_at": "2026-11-14T11:01:17.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:01:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121559086999482691"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1871873711902773248",
+          "start": 0,
+          "username": "naosuizzzzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121559086999482691",
+    "in_reply_to_user_id": "1871873711902773248",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121343463623135238",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naosuizzzzz 支持"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2121342167230861708",
+        "created_at": "2026-11-14T11:01:17.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:01:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121559086999482691"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1871873711902773248",
+              "start": 0,
+              "username": "naosuizzzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121559086999482691",
+        "in_reply_to_user_id": "1871873711902773248",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121343463623135238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naosuizzzzz 支持"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1871873711902773248",
+        "conversation_id": "2121342167230861708",
+        "created_at": "2026-11-13T20:44:29.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T21:44:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121343463623135238"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121343463623135238",
+        "in_reply_to_user_id": "1871873711902773248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121342167230861708",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我对疤痕还是有感情的就是额但是我现在讨厌制作它的过程了 我存了一堆别人的图 我感觉我有恋疤癖 但是看一下画一下就够了我不想在自己身上生产这东西了…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2121559086999482691",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17574,
+          "following_count": 151,
+          "like_count": 6060,
+          "listed_count": 31,
+          "media_count": 962,
+          "tweet_count": 7449
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T11:01:02.000Z",
+        "description": "偶是饭…的二世",
+        "id": "1871873711902773248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121416762378146245",
+        "name": "临死前最后一顿吃什么好？",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871873711902773248/1759341374",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112161274700369921/1GZMSZ7t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 14,
+          "like_count": 37,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "naosuizzzzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

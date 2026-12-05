@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1650126478213001216",
+    "conversation_id": "2125890132075303182",
+    "created_at": "2026-11-28T06:08:22.000Z",
+    "display_text_range": [
+      21,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:08:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126558801751142748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1473929590535983104",
+          "start": 0,
+          "username": "yecang7"
+        },
+        {
+          "end": 20,
+          "id": "2044813899816402944",
+          "start": 9,
+          "username": "gzgzgzgzds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126558801751142748",
+    "in_reply_to_user_id": "1473929590535983104",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126382460514803876",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yecang7 @gzgzgzgzds 云南好好吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1650126478213001216",
+        "conversation_id": "2125890132075303182",
+        "created_at": "2026-11-28T06:08:22.000Z",
+        "display_text_range": [
+          21,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:08:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126558801751142748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1473929590535983104",
+              "start": 0,
+              "username": "yecang7"
+            },
+            {
+              "end": 20,
+              "id": "2044813899816402944",
+              "start": 9,
+              "username": "gzgzgzgzds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126558801751142748",
+        "in_reply_to_user_id": "1473929590535983104",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126382460514803876",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yecang7 @gzgzgzgzds 云南好好吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1473929590535983104",
+        "conversation_id": "2125890132075303182",
+        "created_at": "2026-11-27T18:27:39.000Z",
+        "display_text_range": [
+          20,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:27:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126382460514803876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1650126478213001216",
+              "start": 0,
+              "username": "Yun__V"
+            },
+            {
+              "end": 19,
+              "id": "2044813899816402944",
+              "start": 8,
+              "username": "gzgzgzgzds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126382460514803876",
+        "in_reply_to_user_id": "1650126478213001216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125986920367046935",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yun__V @gzgzgzgzds 是的，云南也很好天气总是很好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2126558801751142748",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17727,
+          "following_count": 154,
+          "like_count": 6092,
+          "listed_count": 31,
+          "media_count": 976,
+          "tweet_count": 7530
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-23T08:13:13.000Z",
+        "description": "放心，一切都不会更糟的",
+        "id": "1473929590535983104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126382460514803876",
+        "name": "叶藏",
+        "pinned_tweet_id": "1631488822080073729",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1473929590535983104/1694972502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1675100979723931648/AiNg-QOz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1698,
+          "following_count": 438,
+          "like_count": 10430,
+          "listed_count": 8,
+          "media_count": 408,
+          "tweet_count": 3476
+        },
+        "url": "",
+        "username": "yecang7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T16:23:25.000Z",
+        "description": "世界上的音乐是听不完的\n\nhttps://t.co/edXlGiJ0Ke",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gzgzgzgzds",
+                "end": 36,
+                "expanded_url": "https://ngl.link/gzgzgzgzds",
+                "start": 13,
+                "url": "https://t.co/edXlGiJ0Ke"
+              }
+            ]
+          }
+        },
+        "id": "2044813899816402944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126528544880963900",
+        "name": "p2p",
+        "pinned_tweet_id": "2123997499073716287",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044813899816402944/1791042587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120737732700053504/lnk4GNcq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 537,
+          "like_count": 6271,
+          "listed_count": 3,
+          "media_count": 286,
+          "tweet_count": 1868
+        },
+        "url": "",
+        "username": "gzgzgzgzds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

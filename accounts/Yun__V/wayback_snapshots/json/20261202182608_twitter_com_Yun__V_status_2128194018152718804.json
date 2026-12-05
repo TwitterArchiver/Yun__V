@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128194009441198080",
+        "3_2128194009445376000"
+      ]
+    },
+    "author_id": "1650126478213001216",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128194018152718804",
+    "created_at": "2026-12-02T18:26:08.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T19:26:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128194018152718804"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EargR1M6Gd",
+          "end": 27,
+          "expanded_url": "https://x.com/Yun__V/status/2128194018152718804/photo/1",
+          "media_key": "3_2128194009441198080",
+          "start": 4,
+          "url": "https://t.co/EargR1M6Gd"
+        },
+        {
+          "display_url": "pic.x.com/EargR1M6Gd",
+          "end": 27,
+          "expanded_url": "https://x.com/Yun__V/status/2128194018152718804/photo/2",
+          "media_key": "3_2128194009445376000",
+          "start": 4,
+          "url": "https://t.co/EargR1M6Gd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128194018152718804",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128194009441198080"
+      },
+      {
+        "media_key": "3_2128194009445376000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我累了 https://t.co/EargR1M6Gd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 617,
+        "media_key": "3_2128194009441198080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdLQnbYAAEsRe.jpg",
+        "width": 993
+      },
+      {
+        "height": 513,
+        "media_key": "3_2128194009445376000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdLQobIAAUdQX.jpg",
+        "width": 993
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128194009441198080",
+            "3_2128194009445376000"
+          ]
+        },
+        "author_id": "1650126478213001216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128194018152718804",
+        "created_at": "2026-12-02T18:26:08.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T19:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128194018152718804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EargR1M6Gd",
+              "end": 27,
+              "expanded_url": "https://x.com/Yun__V/status/2128194018152718804/photo/1",
+              "media_key": "3_2128194009441198080",
+              "start": 4,
+              "url": "https://t.co/EargR1M6Gd"
+            },
+            {
+              "display_url": "pic.x.com/EargR1M6Gd",
+              "end": 27,
+              "expanded_url": "https://x.com/Yun__V/status/2128194018152718804/photo/2",
+              "media_key": "3_2128194009445376000",
+              "start": 4,
+              "url": "https://t.co/EargR1M6Gd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128194018152718804",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128194009441198080"
+          },
+          {
+            "media_key": "3_2128194009445376000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我累了 https://t.co/EargR1M6Gd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T13:16:44.000Z",
+        "description": "strawberry fields forever @hx61zi4Jk332357",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 26,
+                "username": "hx61zi4Jk332357"
+              }
+            ]
+          }
+        },
+        "id": "1650126478213001216",
+        "is_identity_verified": false,
+        "location": "🚪288 ig：theplasticsheep",
+        "most_recent_tweet_id": "2128194018152718804",
+        "name": "theplasticsheep",
+        "pinned_tweet_id": "2114352597297664082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650126478213001216/1786514334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119006113886543872/8hy3tQmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17844,
+          "following_count": 155,
+          "like_count": 6103,
+          "listed_count": 31,
+          "media_count": 978,
+          "tweet_count": 7561
+        },
+        "url": "",
+        "username": "Yun__V",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
